@@ -203,9 +203,3 @@ Compare to ~$2,000/month for a full-time receptionist handling the same workload
 1. Verify `DEFAULT_LANGUAGE` env variable
 2. Check prompt explicitly instructs "reply in the same language as the user"
 3. Add language detection node before AI calls
-
-## Contact
-
-For questions about this deployment or customization help:
-- **LinkedIn:** [Khaled Abdelaziz](https://linkedin.com/in/khaledabdelaziz-ai)
-- **Email:** [khaledabdelaziz1330@gmail.com](mailto:khaledabdelaziz1330@gmail.com)
